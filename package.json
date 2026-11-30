@@ -1,11 +1,12 @@
 {
-  "name": "duck-wars-v88-payments-api",
-  "version": "88.1.0",
+  "name": "duck-wars-test-payments-api",
+  "version": "95.0.0",
   "private": true,
-  "description": "Duck Wars V88 secure web payments backend",
+  "description": "Duck Wars test-only Payment Links adapter; not ready for real transactions",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "test": "node --test server.test.js"
   },
   "engines": {
     "node": ">=18"
@@ -14,3 +15,4 @@
     "stripe": "^18.5.0"
   }
 }
+
